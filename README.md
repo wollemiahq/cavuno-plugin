@@ -69,6 +69,7 @@ needs it.
 
 - **Claude**: install Cavuno from the plugin directory, or run
   `/plugin marketplace add wollemiahq/cavuno-plugin` and install `cavuno`.
+- **ChatGPT**: install the [Cavuno plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad6e36bbcf881918370beb368e08cb7). See <https://cavuno.com/docs/chatgpt>.
 - **Codex, Cursor and Grok**: load this repository as a plugin. These
   clients use `https://mcp.cavuno.com/mcp`.
 
