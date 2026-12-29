@@ -44,7 +44,7 @@ Give the least role that does the job.
 | Change a role | `PATCH /members/{userId}` `{ role }` | Primary owner's role cannot change here |
 | Pause access | `POST /members/{userId}/suspend` | Keeps the role, removes all permissions; `unsuspend` restores |
 | Remove | `DELETE /members/{userId}` | Access ends at once; their work stays. The owner cannot be removed |
-| Transfer primary ownership | `POST /members/transfer-ownership` | Primary owner only; the old owner becomes admin |
+| Transfer primary ownership | `POST /members/transfer-ownership` | Primary owner only. Emails them a code and a link; ownership changes when they enter the code in the dashboard (it lasts 1 hour), and the old owner becomes admin |
 
 Invite and renew responses include an accept `token` and `acceptUrl`. Do not
 print them; the invitee gets the email. Suspend is the reversible choice
