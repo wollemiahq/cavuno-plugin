@@ -30,7 +30,7 @@ Use this skill for recurring housekeeping. Not for:
    [references/job-review-rules.md](references/job-review-rules.md):
    - **Pending:** `read` `/jobs` `{ status: "pending_approval", limit: 100 }`,
      paging; `read` `/jobs/{id}` for each job you assess (the list omits
-     `description`, `applicationUrl` and locations).
+     `description` and remote eligibility).
    - **Stale:** `query` `/jobs/search` with
      `{ filters: { status: ["published"], publishedAt: { lte: "<ISO date>" } } }`.
      Use the age the user gives, otherwise the board's
