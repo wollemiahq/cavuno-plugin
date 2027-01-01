@@ -6,8 +6,8 @@ search experience. Valid data makes a job eligible; it never guarantees
 display, ranking or timing.
 
 The `/jobs` list returns title, status, company ID, employment type, remote
-option, seniority, salary, dates, skills and categories. `description`,
-`applicationUrl`, `officeLocations` and remote eligibility come only from
+option, seniority, salary, dates, skills, categories, `applicationUrl` and
+`officeLocations`. `description` and remote eligibility come only from
 `GET /jobs/{id}`; read details for a sample, or for every job when the user
 asks for a full audit.
 
