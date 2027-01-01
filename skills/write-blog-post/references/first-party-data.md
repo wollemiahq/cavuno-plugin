@@ -24,9 +24,8 @@ your own data. The E-E-A-T guide calls this data-driven experience.
 
 Each result carries `title`, `companyId`, `categories`, `skills`,
 `seniority`, `remoteOption`, `employmentType`, `salaryMin`, `salaryMax`,
-`salaryCurrency`, `salaryTimeframe` and `publishedAt`. Location is not in
-search results: `read` `/jobs/{id}` for `officeLocations` (city, region,
-country), so limit location analysis to a stated sample.
+`salaryCurrency`, `salaryTimeframe`, `publishedAt` and `officeLocations`
+(city, region, country; empty when the job has none).
 
 ## What to derive
 
@@ -36,7 +35,7 @@ country), so limit location analysis to a stated sample.
 | Who is hiring | Count jobs per `companyId`; `read` `/companies/{id}` for names | "The most active employers this month were..." |
 | Demand by category or skill | Count jobs per slug in `categories` or `skills` | Share of the jobs read, with the total |
 | Remote share | Count `remoteOption` values | "x of y roles were remote" |
-| Demand by location | `officeLocations` from a sample of job details | Name the sample size |
+| Demand by location | Count jobs per city, region or country in `officeLocations` | Share of the jobs read, with the total |
 | Seniority mix | Count `seniority` | Entry level vs senior counts |
 
 ## Rules
